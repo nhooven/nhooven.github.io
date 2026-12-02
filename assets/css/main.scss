@@ -3,18 +3,24 @@
 search: false
 ---
 
+// variables before the imports
+$masthead-link-color: #ffffff;
+$masthead-link-color-hover: #ffffff;
+$navicon-link-color-hover: #ffffff;
+
 @charset "utf-8";
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
 // overrides after import
+
 // general text size
 .page__content p,
 .archive__item p,
 .archive p {
 
-  font-size: 0.75em;
+  font-size: 0.65em;
 
 }
 
@@ -36,3 +42,18 @@ search: false
 .sidebar .label {
   font-size: 0.85em;
 }
+
+// masthead color
+.masthead,
+.masthead__innerwrap,
+.greedy-nav { background-color: #385623; }
+
+// underline when links are hovered
+.greedy-nav .visible-links a:before { background: #ffffff; }
+
+// title color
+.masthead .site-title { color: #FFFFFF; } 
+
+// footer fill and font color
+.page__footer { background-color: #385623; }
+.page__footer-copyright { color: #ffffff; }

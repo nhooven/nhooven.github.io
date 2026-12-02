@@ -6,14 +6,14 @@ permalink: /research/
 <!-- text box style -->
 <style type="text/css">
 .green-box {
-      background-color: darkgreen;
+      background-color: #385623;
       padding: 5px;
       color: white;
 	  font-weight: bold;
 } 
 </style> 
 
-**Research Interests**
+<p style = "font-size:22px; font-weight:bold"> Research Interests </p>
 
 <!-- box 1 -->
 <div class="green-box">
